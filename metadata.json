@@ -1,0 +1,5 @@
+{
+  "name": "AI Dashboard Generator",
+  "description": "An intelligent analytics tool that accepts data uploads (CSV, XLSX), automatically analyzes the data, generates interactive dashboards with recommended chart types, and provides AI-generated insights and a Q&A interface.",
+  "requestFramePermissions": []
+}
